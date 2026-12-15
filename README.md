@@ -71,3 +71,4 @@ Yes. Existing map files load as they were written, although re-baking with the 2
 Substance 3D Painter is a product of Adobe Inc. and its subsidiaries. Feature names, shelf content, and file formats belong to their respective owners. Availability and behavior can differ by license plan and Windows build.
 
 <!-- m:bbf31c170b -->
+
